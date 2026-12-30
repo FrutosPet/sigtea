@@ -1,0 +1,35 @@
+[
+  {
+    "tabela": "municipio",
+    "arquivo": "municipios.csv",
+    "versao": "IBGE-localidades-2026-12-30-cf005d027717",
+    "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+    "edicao": "IBGE-localidades-2026-12-30",
+    "data_download": "2026-12-30",
+    "linhas": 5571,
+    "sha256_original": "cf005d0277172793bc3c3409a926aeae307dff6a3468d75c7edf8ffb7b49cf7a",
+    "sha256_csv": "a5819f8729b49a6b4e31e44c7d8edc5bc284d071ca733f9b9a7483a80068edcc"
+  },
+  {
+    "tabela": "cbo",
+    "arquivo": "cbo.csv",
+    "versao": "CBO2002-coleta-2026-12-30-ad6d51d5d139",
+    "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads/cbo2002-ocupacao.csv",
+    "edicao": "CBO2002-coleta-2026-12-30",
+    "data_download": "2026-12-30",
+    "linhas": 2694,
+    "sha256_original": "ad6d51d5d139125b15ea746464b2a39fa832ae295cdb6aa63dc7eddf2d2bed00",
+    "sha256_csv": "4fcd3c1a105cbd157152c99b14ae25dd743131c1f6be9cd003e8302ee443fda6"
+  },
+  {
+    "tabela": "cid",
+    "arquivo": "cid10.csv",
+    "versao": "CID10-V2008-84f238092755",
+    "fonte": "http://www2.datasus.gov.br/cid10/V2008/downloads/CID10CSV.zip",
+    "edicao": "CID10-V2008",
+    "data_download": "2026-12-30",
+    "linhas": 12451,
+    "sha256_original": "84f23809275575f751255048064bbb244b0de33fd5987ab98df0f98e5f5d2c95",
+    "sha256_csv": "c6744dd0f7122c25d693325c3cd836459014151f6092ba6a808e1bb773ff89d1"
+  }
+]
